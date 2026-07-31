@@ -43,6 +43,7 @@ postgresql-test-hook.section.md
 premake.section.md
 python.section.md
 scons.section.md
+setJavaClassPath.section.md
 tauri.section.md
 tetex-tex-live.section.md
 udevCheckHook.section.md
