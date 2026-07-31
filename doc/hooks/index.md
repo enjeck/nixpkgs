@@ -15,6 +15,7 @@ breakpoint.section.md
 cernlib.section.md
 check-phase-thread-limit-hook.section.md
 cmake.section.md
+copyPkgconfigItems.section.md
 desktop-file-utils.section.md
 gdk-pixbuf.section.md
 ghc.section.md
